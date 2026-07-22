@@ -10,4 +10,4 @@ An Android mobile application developed in Kotlin, featuring custom interactive 
 ## 🛠️ Built With
 * **Language:** Kotlin
 * **Platform:** Android
-* **Build System:** Gradle (`build.gradle.kts`)
+* **Build System:** Gradle
